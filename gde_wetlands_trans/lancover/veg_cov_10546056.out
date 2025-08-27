@@ -1,0 +1,15 @@
+Job completed.
+
+JOB STATISTICS
+==============
+Job ID: 10546056
+Cluster: snellius
+User/Group: otoo0001/otoo0001
+State: OUT_OF_MEMORY (exit code 0)
+Nodes: 1
+Cores per node: 128
+CPU Utilized: 00:01:04
+CPU Efficiency: 0.59% of 03:01:20 core-walltime
+Job Wall-clock time: 00:01:25
+Memory Utilized: 124.47 GB
+Memory Efficiency: 77.79% of 160.00 GB
